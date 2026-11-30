@@ -1,27 +1,60 @@
-# Merhaba, ben Elanur Beycan
+# Elanur Beycan
 
-Yazılım geliştirme alanında staj fırsatları arıyorum. Python, C#, PHP ve JavaScript ile web uygulamaları, algoritma projeleri ve veri bilimi çalışmaları geliştiriyorum.
+**Python Backend · Uygulamalı Yapay Zekâ**
 
-[LinkedIn](https://www.linkedin.com/in/elanurbeycan) · [Portföy](https://elanur04.github.io/)
+Bartın Üniversitesi’nde 4. sınıf bilgisayar mühendisliği öğrencisiyim; beklenen mezuniyetim **Temmuz 2027**. Python ve FastAPI ile veri işleyen servisler, yapay zekâ entegrasyonları ve bunları kullanan web uygulamaları geliştiriyorum. **Backend ve uygulamalı yapay zekâ alanlarında staj / junior fırsatlarına açığım.**
 
-## Seçilmiş projeler
+[Portfolyo](https://elanur04.github.io/) · [CV (PDF)](https://elanur04.github.io/Elanur_Beycan_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/elanurbeycan) · [E-posta](mailto:beycanelanur@gmail.com)
 
-| Proje | Problem ve teknik odak | Teknolojiler |
-| --- | --- | --- |
-| [GeoSim](https://github.com/elanur04/geosim) | OSM ve uydu verisinden düzenlenebilir şehir modeli; yol grafı üzerinde trafik senaryoları. API, coğrafi veri işleme, Web Worker ve otomatik testler. | Python, FastAPI, React, deck.gl, SQLite |
-| [Kuru Temizleme · Kubernetes](https://github.com/elanur04/kuru-temizleme-k8s) | Sipariş yönetimi uygulamasını konteynerleştirme; Kubernetes manifestleri ve CI/CD akışı. [Demo videosu](https://youtu.be/Qqmm9rNvvak). | PHP, MySQL, Docker, Kubernetes, GitHub Actions |
-| [QoS Network Optimizer](https://github.com/elanur04/QoS-Network-Optimizer) | Gecikme, güvenilirlik ve kaynak maliyetini dengeleyen rota optimizasyonu. Ekip projesinin fork'u; katkı ve sorumluluklar README'de. | Python, NetworkX, Q-Learning, PyQt6 |
-| [Öğrenci Verileri · ML](https://github.com/elanur04/student_depression) | Keşifçi analiz, dört sınıflandırıcı karşılaştırması ve kaydedilmiş SVM modeliyle çıkarım. Eğitim amaçlıdır. | pandas, scikit-learn, Streamlit |
-| [3D Bin Packing](https://github.com/elanur04/3D-Bin-Packing-Optimization) | Koli yerleştirmede genetik algoritma ve balina optimizasyonunu karşılaştıran görsel uygulama. | Python, Streamlit, Plotly |
+## Öne çıkan çalışmalar
 
-## Projelerde kullandığım araçlar
+### [GeoSim](https://github.com/elanur04/geosim) · Bitirme projesi, geliştiriliyor
 
-- **Uygulama geliştirme:** Python / FastAPI, React / JavaScript, PHP / MySQL, C# / .NET MAUI
-- **Veri ve algoritmalar:** pandas, NumPy, scikit-learn, NetworkX, coğrafi veri işleme
-- **Geliştirme süreci:** Git, otomatik testler, Docker, Kubernetes, GitHub Actions
+Uydu görüntüleri ve OpenStreetMap verisini düzenlenebilir şehir modellerine ve trafik senaryolarına dönüştüren bir araştırma prototipi.
 
-Projelerin kurulum adımları, teknik kararları ve mevcut sınırlamaları ilgili depolarda yer alıyor. Staj ve proje görüşmeleri için [LinkedIn üzerinden iletişime geçebilirsiniz](https://www.linkedin.com/in/elanurbeycan).
+- **Katkım:** FastAPI servisi, bina tespit maskelerinden GeoJSON poligonları üretimi ve Shapely/STRtree ile OSM verisiyle birleştirme.
+- **Uygulama:** React / deck.gl arayüzü, SQLite ile çalışma alanı kaydı ve Web Worker içinde trafik simülasyonu.
+- **İncelemek için:** [Mimari, kurulum ve testler](https://github.com/elanur04/geosim#teknik-odak). Trafik modeli gerçek trafik sayımlarıyla kalibre edilmiş değildir.
+
+**Python · FastAPI · OpenCV · Shapely · React · SQLite**
+
+### [Öğrenci Verileri ile Makine Öğrenmesi](https://github.com/elanur04/student_depression)
+
+27.901 kayıt üzerinde veri hazırlama, keşifsel analiz ve dört sınıflandırıcının karşılaştırılması.
+
+- **Katkım:** Veri analizi ve model karşılaştırması; kayıtlı SVM modeli ve ölçekleyiciyi kullanan Streamlit tahmin arayüzü.
+- **Sonuç:** Notebook’un 5.581 kayıtlık test kümesinde SVM doğruluğu yaklaşık **%84**. Ön işlemedeki veri sızıntısı riski nedeniyle bu sonuç yeniden değerlendirilmelidir. [Deney koşulları ve sınırlamalar](https://github.com/elanur04/student_depression#sonuçlar) depoda belgelenmiştir; eğitim amaçlıdır, klinik tanı aracı değildir.
+
+**Python · pandas · scikit-learn · Streamlit**
+
+### [Uygulamadan Buluta: Kubernetes & CI/CD](https://github.com/elanur04/kuru-temizleme-k8s)
+
+PHP/MySQL sipariş yönetimi uygulamasını Docker ile paketleyip Google Kubernetes Engine’e taşıdım.
+
+- **Katkım:** Kubernetes Deployment, Service, PVC, ConfigMap ve NetworkPolicy manifestleri; GitHub Actions ile imaj oluşturma ve dağıtım akışı.
+- **İncelemek için:** [Proje ve kurulum](https://github.com/elanur04/kuru-temizleme-k8s) · [Demo videosu](https://youtu.be/Qqmm9rNvvak).
+
+**Docker · Kubernetes · GKE · GitHub Actions · PHP · MySQL**
+
+## Ekip çalışması ve algoritmalar
+
+- **[QoS Network Optimizer](https://github.com/elanur04/QoS-Network-Optimizer):** 7 kişilik ekip projesinin koordinasyonu; ağ modelleme ve Q-Learning ile rota optimizasyonuna katkı. Bu depo ekip projesinin fork’udur; [kişisel sorumluluklarım](https://github.com/elanur04/QoS-Network-Optimizer#my-contributions--responsibilities) ayrıca açıklanmıştır.
+- **[3D Bin Packing / PackOptima](https://github.com/elanur04/3D-Bin-Packing-Optimization):** Genetik algoritma ve balina optimizasyonunu karşılaştıran, yerleşimleri Plotly ile görselleştiren Streamlit uygulaması.
+
+## Deneyim ve teknik odak
+
+**Web Geliştirici Stajyer · Beranet · Temmuz–Eylül 2024**
+
+Müşteri taleplerine göre HTML, CSS ve PHP ile web sayfaları geliştirdim ve güncelledim; sürüm kontrolünde Git kullandım.
+
+| Alan | Projelerde kullandığım araçlar |
+| --- | --- |
+| Backend ve veri | Python, FastAPI, REST API, SQL, MySQL, SQLite |
+| Yapay zekâ ve analiz | pandas, NumPy, scikit-learn, OpenCV, Shapely |
+| Uygulama ve geliştirme süreci | React, JavaScript, Git, otomatik testler, Docker, Kubernetes, GitHub Actions |
+
+Bartın Üniversitesi Yapay Zekâ ve Veri Bilimi Kulübü’nde yönetim ekibi üyesi ve ML eğitmeni olarak da yer alıyorum. Projelerimin kurulum adımları, teknik kararları ve mevcut sınırları ilgili depolarda bulunuyor.
 
 ---
 
-**EN:** I am seeking a software development internship. My projects cover web applications, geospatial simulation, machine learning and containerized deployments. See the repositories above for implementation details, setup steps and project limitations.
+**English:** I’m a final-year Computer Engineering student at Bartın University, graduating in July 2027. I’m seeking **Python backend / applied AI internships and junior opportunities**. My work connects FastAPI services, geospatial data processing, machine-learning inference and containerized deployments. I also contributed to Q-Learning and coordinated a seven-person university team project. Explore my [bilingual portfolio](https://elanur04.github.io/) or contact me by [email](mailto:beycanelanur@gmail.com).
